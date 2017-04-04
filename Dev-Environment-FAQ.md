@@ -12,7 +12,7 @@ Easiest way to resolve to to install postgres with [Homebrew](https://brew.sh/)
 
 `brew install postgresql`
 
-### I'm on Mac and see [SSL: CERTIFICATE_VERIFY_FAILED] when authenticating locally
+### 3. I'm on Mac and see [SSL: CERTIFICATE_VERIFY_FAILED] when authenticating locally
 This is super annoying (as it works fine on Win and Lin)  I couldn't find any elegant solution other than monkey patching my local request.py file, at line 1363, replacing https_open to look like this.  [Some background here](http://stackoverflow.com/questions/33770129/how-do-i-disable-the-ssl-check-in-python-3-x) Better solutions are most welcome, please submit if you have them 😄 
 
 
