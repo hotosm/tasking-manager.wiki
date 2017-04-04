@@ -13,6 +13,33 @@ Following must be available locally:
 ### Build & Run the PostGIS dockerfile
 
 1. From the root of the project:
-    1. `docker build -t tasking-manager-db ./devops/postgis` 
-2. The image should be downloaded and build locally.  Once complete you should see it listed by doing:
-    1. `docker images` 
+
+`
+docker build -t tasking-manager-db ./devops/postgis
+` 
+
+2. The image should be downloaded and build locally.  Once complete you should see it listed, with
+
+`
+docker images
+` 
+
+3. You can now run the image (this will run PostGIS in a docker container, with port 5432 mapped to localhost):
+
+`
+docker run -d -p 5432:5432 tasking-manager-db
+`
+
+4.  Confirm the image is running successfully:
+
+`
+docker ps
+`
+
+5. Finally you can set your env variable to point at your containerised DB:
+
+`
+export TM_DB=postgresql://hottm:hottm@localhost/tasking-manager
+`
+
+6.  Refer to the rest of the instructions in the README to setup the DB and run the app
