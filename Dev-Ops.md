@@ -15,7 +15,7 @@ Following must be available locally:
 1. From the root of the project:
 
 `
-docker build -t tasking-manager-db ./devops/postgis
+docker build -t tasking-manager-db ./devops/docker/postgis
 ` 
 
 2. The image should be downloaded and build locally.  Once complete you should see it listed, with
