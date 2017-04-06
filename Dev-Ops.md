@@ -43,3 +43,31 @@ export TM_DB=postgresql://hottm:hottm@localhost/tasking-manager
 `
 
 6.  Refer to the rest of the instructions in the README to setup the DB and run the app
+
+# Non-Docker
+
+## Creating the PostGIS database
+
+It may be the case you would like to set up the database without using Docker for one reason or another. This provides you with a set of commands to create the database and export the database address to allow you to dive into server development.
+
+### Dependencies
+
+First, ensure that Postgresql and PostGIS are installed and running on your computer.
+
+### Create the database user and database
+
+Assuming you have sudo access and the unix Postgresql owner is `postgres`:
+
+```
+$ sudo -u postgres psql
+$ CREATE USER "hottm" PASSWORD 'hottm';
+$ CREATE DATABASE "tasking-manager" OWNER "hottm";
+$ \c "tasking-manager";
+$ CREATE EXTENSION postgis;
+```
+
+Finally, add the environmental variable to access the database:
+
+`
+export TM_DB=postgresql://hottm:hottm@localhost/tasking-manager
+`
