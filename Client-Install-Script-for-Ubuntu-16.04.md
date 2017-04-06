@@ -43,6 +43,12 @@ pip install -r requirements.txt &&
 
 echo fs.inotify.max_user_watches=524288 | sudo tee -a /etc/sysctl.conf && sudo sysctl -p &&
 
+sudo -u postgres psql -c "CREATE USER hottm WITH PASSWORD 'hottm';" &&
+sudo -u postgres createdb -T template0 tasking-manager -E UTF8 -O hottm &&
+sudo -u postgres psql -d tasking-manager -c "CREATE EXTENSION postgis;" &&
+export TM_DB="postgresql://hottm:hottm@localhost/tasking-manager" &&
+./venv/bin/python3.6 manage.py db upgrade &&
+
 cd client/ &&
 npm install &&
 gulp build &&
