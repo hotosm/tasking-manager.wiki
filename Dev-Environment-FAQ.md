@@ -26,7 +26,7 @@ def https_open(self, req):
             context=ctx, check_hostname=self._check_hostname)
 ```
 
-### 4. I can't login locally
+### 4. I can't login locally when not running the API locally
 If you are not using an API that is running locally, your login callback will be redirected relative to the API URL. This means that you cannot login locally. To work around this, you can do the following:
 - open your developer tools in your browser and watch the network tab
 - click the login button and login to OSM. After a successful login it will redirect you where the API lives.
