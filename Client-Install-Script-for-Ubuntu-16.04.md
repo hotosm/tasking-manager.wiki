@@ -68,5 +68,5 @@ To run the server, you can now navigate back into the top directory of the taski
 
 <pre>
 cd ../ &&
-venv/bin/python manage.py runserver
+venv/bin/python manage.py runserver -d
 </pre>
