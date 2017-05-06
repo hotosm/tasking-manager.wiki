@@ -70,3 +70,9 @@ To run the server, you can now navigate back into the top directory of the taski
 cd ../ &&
 venv/bin/python manage.py runserver -d
 </pre>
+
+If you need to access administrator functions within the tasking manager, you will need to make yourself an administrator. Before you run these tasks, ensure you have successfully logged into the tasking manager with your OSM account.
+
+<pre>
+sudo -u postgres psql -d tasking-manager -c "UPDATE users SET role = 1 WHERE username = 'yourosmusername';"
+</pre>
