@@ -64,12 +64,6 @@ export TM_ENV="Dev" &&
 export TM_SECRET="putarandomstringinhereformaximumsecurity"
 </pre>
 
-Then, one fix necessary at the moment to register the supplied consumer key is to change Line 14 of `server/config.py` to be the following:
-
-<pre>
-'consumer_key': os.getenv('TM_CONSUMER_KEY'),
-</pre>
-
 To run the server, you can now navigate back into the top directory of the tasking manager and use python to start it:
 
 <pre>
