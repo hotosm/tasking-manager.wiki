@@ -25,4 +25,4 @@ Use Transifex's ```tx pull``` to get all translations from Transifex.
 In this example we are adding support for German.
 * Add a new .json file with the appropriate language code as the name of the file, so in this case de.json.
 * Configure local mapping by using Transifex's set command: ```tx set -r tasking-manager-3.master -l de client/locale/de.json```
-* TODO: add instructions for adding the language to the supported languages
+* Add the new language and language code to the config file so it shows up in dropdowns etc. in server/config.py
