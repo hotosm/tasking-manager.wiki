@@ -55,13 +55,14 @@ gulp build &&
 gulp run
 </pre>
 
-This will start the server locally, but many of the URLs will point to the live instance. So the next thing you will need to do is go to `https://www.openstreetmap.org/user/add your OSM username here/oauth_clients/new` and create a client with an application name and URL that users will see when logging into your application (if you are testing locally, then you can just add your GitHub or other website to the URL). The only permissions box that needs to be checked is `Read their user preferences`. After registering your application on that page, you will be given a consumer key and consumer secret that are used in authenticating. Now add those to your environment along with a few other variables to signal that you want to run the server locally:
+This will start the server locally, but many of the URLs will point to the live instance. So the next thing you will need to do is go to `https://www.openstreetmap.org/user/add your OSM username here/oauth_clients/new` and create a client with an application name and URL that users will see when logging into your application (if you are testing locally, then you can just add your GitHub or other website to the URL). The only permissions box that needs to be checked is `Read their user preferences`. After registering your application on that page, you will be given a consumer key and consumer secret that are used in authenticating. Now add those to your environment along with a few other variables to signal that you want to run the server locally (never use these value for a production machine or any machine exposed to the internet):
 
 <pre>
-export TM_CONSUMER_KEY="paste the consumer key here" &&
-export TM_CONSUMER_SECRET="paste the consumer secret here" &&
+export TM_DB="postgresql://hottm:hottm@localhost/tasking-manager" &&
+export TM_CONSUMER_KEY="VLm4AmuigZODSZQSEEdarv8LhFi4NFodc9JbvvEl" &&
+export TM_CONSUMER_SECRET="hkS6CwbTJjpwPeIuVJemj4Y5H2WoXYYpiSUBVlhO" &&
 export TM_ENV="Dev" &&
-export TM_SECRET="putarandomstringinhereformaximumsecurity"
+export TM_SECRET="45dfHJJ456dRh378gGFergeqrgtDFGerterRte"
 </pre>
 
 To run the server, you can now navigate back into the top directory of the tasking manager and use python to start it:
