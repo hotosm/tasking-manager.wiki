@@ -27,6 +27,7 @@ sudo apt-get -y install libgeos-dev &&
 sudo apt-get -y install libproj9 &&
 sudo apt-get -y install libproj-dev &&
 sudo apt-get -y install libgdal1-dev &&
+sudo apt-get -y install libjson-c-dev &&
 cd postgis-2.2.4dev &&
 ./configure &&
 make &&
