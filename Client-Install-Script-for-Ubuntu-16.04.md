@@ -78,3 +78,9 @@ If you need to access administrator functions within the tasking manager, you wi
 <pre>
 sudo -u postgres psql -d tasking-manager -c "UPDATE users SET role = 1 WHERE username = 'yourosmusername';"
 </pre>
+
+Finally, if you wish to access your development tasking manager from another computer on your network, include a host parameter when running the server:
+
+<pre>
+venv/bin/python manage.py runserver --host 0.0.0.0 -d
+</pre>
