@@ -1,0 +1,1 @@
+This guide intends to walk you through the process of customizing the Tasking Manager for your own use. 
