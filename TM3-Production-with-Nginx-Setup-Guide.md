@@ -225,8 +225,7 @@ Environment=TM_CONSUMER_SECRET=<OSM OAuth Consumer Secret>
 Environment=TM_SECRET=<pick any value>
 Environment=TM_CONSUMER_KEY=<OSM OAuth Consumer Key>
 Environment=TM_ENV=Prod
-ExecStart=/home/tm3 <replace_user_here>/tasking-manager/venv/bin/gunicorn -b
-unix:/home/tm3 <replace_user_here>/tasking-manager/tm3.sock -w 7 --timeout 179 manage:application
+ExecStart=/home/tm3 <replace_user_here>/tasking-manager/venv/bin/gunicorn -b unix:/home/tm3 <replace_user_here>/tasking-manager/tm3.sock -w 7 --timeout 179 manage:application
 Restart=always
 [Install]
 WantedBy=multi-user.target
