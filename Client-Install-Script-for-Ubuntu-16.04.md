@@ -48,8 +48,22 @@ sudo -u postgres psql -c "CREATE USER hottm WITH PASSWORD 'hottm';" &&
 sudo -u postgres createdb -T template0 tasking-manager -E UTF8 -O hottm &&
 sudo -u postgres psql -d tasking-manager -c "CREATE EXTENSION postgis;" &&
 export TM_DB="postgresql://hottm:hottm@localhost/tasking-manager" &&
+export TM_CONSUMER_KEY="VLm4AmuigZODSZQSEEdarv8LhFi4NFodc9JbvvEl" &&
+export TM_CONSUMER_SECRET="hkS6CwbTJjpwPeIuVJemj4Y5H2WoXYYpiSUBVlhO" &&
+export TM_ENV="Dev" &&
+export TM_SECRET="45dfHJJ456dRh378gGFergeqrgtDFGerterRte" &&
 ./venv/bin/python3.6 manage.py db upgrade &&
 
+cd client/ &&
+npm install &&
+gulp build &&
+cd ../ &&
+venv/bin/python manage.py runserver -d
+</pre>
+
+If you prefer to use the client only development features you can use Gulp to run the client:
+
+<pre>
 cd client/ &&
 npm install &&
 gulp build &&
