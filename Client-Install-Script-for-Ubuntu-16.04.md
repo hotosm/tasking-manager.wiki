@@ -80,6 +80,14 @@ export TM_ENV="Dev" &&
 export TM_SECRET="45dfHJJ456dRh378gGFergeqrgtDFGerterRte"
 </pre>
 
+Limited Email sending can be enabled via something as simple as a gmail account, otherwise these variable should be set to your environment.
+
+<pre>
+export TM_SMTP_HOST="smtp.gmail.com:587"
+export TM_SMTP_USER="yourgmailnamehere@gmail.com"
+export TM_SMTP_PASSWORD="yourpasswordhere"
+</pre>
+
 To run the server, you can now navigate back into the top directory of the tasking manager and use python to start it:
 
 <pre>
