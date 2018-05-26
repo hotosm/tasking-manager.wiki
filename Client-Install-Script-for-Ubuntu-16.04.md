@@ -61,6 +61,8 @@ cd ../ &&
 venv/bin/python manage.py runserver -d
 </pre>
 
+Note: Last reviewed May 26, 2018 after experience of problems installing, but worked as expected, can copy/paste the above to a working TM3 install in a VirtualBox VM with desktop lubuntu 16.04.2 iso installed.
+
 If you prefer to use the client only development features you can use Gulp to run the client:
 
 <pre>
