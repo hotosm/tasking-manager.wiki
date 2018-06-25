@@ -1,4 +1,4 @@
-(Not sure if these commands need to be done in the same venv as the running server, but I did it in the same venv as the running server by putting the running server in the background then running the gen_token command)
+(The command line can be run in any shell session as long as you are in the tasking-manager directory.)
 
 
 1. Run the command line manage.py with the gen_token option and -u OSM_User_ID_number
