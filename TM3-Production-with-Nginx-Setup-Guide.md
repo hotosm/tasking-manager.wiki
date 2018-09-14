@@ -184,7 +184,7 @@ sudo service nginx restart
 
 ### Setup OAuth in OSM
 
-Access here: https://www.openstreetmap.org/user/<your-username>/oauth_clients/new
+Access here: https://www.openstreetmap.org/user/your-username/oauth_clients/new
 
 ```
 Name: TM3_VBOX
