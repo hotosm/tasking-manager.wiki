@@ -85,7 +85,8 @@ export TM_SECRET="45dfHJJ456dRh378gGFergeqrgtDFGerterRte"
 Limited Email sending can be enabled via something as simple as a gmail account, otherwise these variable should be set to your environment.
 
 <pre>
-export TM_SMTP_HOST="smtp.gmail.com:587"
+export TM_SMTP_HOST="smtp.gmail.com"
+export TM_SMTP_PORT="587"
 export TM_SMTP_USER="yourgmailnamehere@gmail.com"
 export TM_SMTP_PASSWORD="yourpasswordhere"
 </pre>
