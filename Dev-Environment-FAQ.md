@@ -26,6 +26,11 @@ def https_open(self, req):
             context=ctx, check_hostname=self._check_hostname)
 ```
 
+**Update:**
+- Run `venv/bin/pip install requests[security]` from TM working directory
+- If the [error still persists](https://stackoverflow.com/questions/27835619/urllib-and-ssl-certificate-verify-failed-error), there are chances that might be running a fresh installation of Python 3.6. You'll have to install the `certifi` package using:
+`/Applications/Python\ 3.6/Install\ Certificates.command`
+
 ### 4. I can't login locally when not running the API locally
 Your login callback will be redirected relatively to the API URL. If you running the client locally but not pointing to a local API, this means that you cannot login locally. To work around this, you can do the following:
 - open your developer tools in your browser and watch the network tab
