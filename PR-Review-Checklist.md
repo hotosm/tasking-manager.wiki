@@ -1,5 +1,5 @@
 Assumptions:
-1. You have set all environmental variables related to database, consumer key, and so forth.
+1. You have set all [environmental variables](https://github.com/hotosm/tasking-manager#environment-vars) related to database, consumer key, and so forth.
 2. You are in the `tasking-manager` base directory.
 3. You have the python virtual environment in the `./venv/` directory.
 
