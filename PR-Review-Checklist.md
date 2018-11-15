@@ -42,6 +42,8 @@ Upgrade the database (it may be wise to back up your database first):
 
 `venv/bin/python manage.py db upgrade`
 
+If you get an error, you may have an upgraded database from a prior PR. Try downgrading to develop (`venv/bin/python manage.py db downgrade`).
+
 ### Test and coverage
 
 I have found it better to run tests on a separate database from the live version, but the choice is up to you. Again, it is probably wise to back up your database first if you choose to run it on your main database.
