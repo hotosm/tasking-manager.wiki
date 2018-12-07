@@ -64,12 +64,21 @@ This is a small list of possible scenarios that you should test. Ideally, you wo
 
 ## Post-review
 
-After reviewing, you'll want to return to develop, rebuild your client folder, and also downgrade your database:
+After reviewing, you'll want to downgrade your database, return to develop, and rebuild your client folder (just so you do not forget next time):
 
 ```
+# downgrade assumes one lower revision,
+#   so if a PR contains multiple revisions,
+#   you may have to run this command more than once
+
+venv/bin/python manage.py db downgrade
+
+# _now_ you can return to develop.
+# if you do before downgrading, flask_migrate will not
+#   know what the version is pointing to.
+
 git checkout develop
 cd client
 gulp build
 cd ../
-venv/bin/python manage.py db downgrade HEAD
 ```
