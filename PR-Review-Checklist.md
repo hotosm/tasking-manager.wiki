@@ -60,3 +60,16 @@ This is a small list of possible scenarios that you should test. Ideally, you wo
 * Do changes touch messaging? Try logging in with two separate accounts in two browsers (e.g. one open with private browsing) and interacting between users.
 * Do changes touch the check out process? Check out a task for mapping and unlock it. Check out another task for mapping and mark it done. Check out a task and unlock it. Check out a task for validation and mark it validated. Check out a task for validation and mark it invalidated.
 * Do changes touch on task commenting? Comment on a task without checking it out. Comment on a task while checked out for mapping. Comment on a task while checked out for validating.
+
+
+## Post-review
+
+After reviewing, you'll want to return to develop, rebuild your client folder, and also downgrade your database:
+
+```
+git checkout develop
+cd client
+gulp build
+cd ../
+venv/bin/python manage.py db downgrade HEAD
+```
