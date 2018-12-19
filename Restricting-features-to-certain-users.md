@@ -1,4 +1,6 @@
-For one reason or another, you may be interested in exposing a feature only to certain users. This could be either role-based (e.g. project manager), level-based (beginner versus advanced), or expert mode-based. You can accomplish these in Angular on the frontend and should also check on the backend.
+For one reason or another, you may be interested in exposing a feature only to certain users. This could be either role-based (e.g. project manager), level-based (beginner versus advanced), or expert mode-based. You can accomplish this both on the frontend and the backend!
+
+# Frontend
 
 On the frontend, these can be implemented in a variety of ways on `div`s, including `ng-if`, `ng-show`, and `ng-hide` for a given logic statement.
 
@@ -51,4 +53,10 @@ Alternatively, if you want to hide something from new mappers, you could try
 <div ng-hide="profileCtrl.userDetails.mappingLevel === 'BEGINNER'">
   This is for non-beginner mappers
 </div>
+```
+
+# Backend
+
+```
+@tm.pm_only()
 ```
