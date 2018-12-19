@@ -30,6 +30,7 @@ Rebuild the frontend client:
 
 ```
 cd client
+npm install
 gulp build
 cd ...
 ```
