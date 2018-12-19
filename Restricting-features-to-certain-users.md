@@ -40,11 +40,15 @@ projectCtrl.userDetails.isExpert
 Let's say you want to show something only for admins. You could do the following
 
 ```
-<div ng-show="profileCtrl.userDetails.role === 'ADMIN'">Only admins should see this</div>
+<div ng-show="profileCtrl.userDetails.role === 'ADMIN'">
+  Only admins should see this
+</div>
 ```
 
 Alternatively, if you want to hide something from new mappers, you could try
 
 ```
-<div ng-hide="profileCtrl.userDetails.mappingLevel === 'BEGINNER'">This is for non-beginner mappers</div>
+<div ng-hide="profileCtrl.userDetails.mappingLevel === 'BEGINNER'">
+  This is for non-beginner mappers
+</div>
 ```
