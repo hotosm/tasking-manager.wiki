@@ -8,7 +8,7 @@ The method by which you install TM3 on your own computer will vary, but you shou
 * You have [installed python3.6 (preferably in a virtual environment) and all of the requirements via pip](https://github.com/hotosm/tasking-manager#dependencies).
 * You have [installed all of the nodeJS modules in the client folder and gulp built the client](https://github.com/hotosm/tasking-manager#client-development).
 * You have [set all the environmental variables needed to run the TM3](https://github.com/hotosm/tasking-manager#environment-vars).
-* You have created a new database for TM3 with the same owner as your TM2 database.
+* You have [created a new database for TM3](https://github.com/hotosm/tasking-manager/wiki/Dev-Ops) with the same owner as your TM2 database.
 * You have [populated the database schema for TM3 using alembic](https://github.com/hotosm/tasking-manager#creating-the-db).
 
 A check to ensure all of these conditions are met is to start the TM3 app, launch the main homepage , and click on while watching the console. It will say there are currently no projects, which is expected since you have a skeleton database, but you should make sure no errors are thrown when the application tries checking for projects. If the page loads successfully and no errors occur, then you should be set!
