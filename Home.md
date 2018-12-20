@@ -2,7 +2,7 @@ Welcome to the Tasking Manager wiki! Please take a look in the table of pages to
 
 ## Hosting a TM3 Instance
 
-If you are currently running Tasking Manager version 2, you may be interested in the [migration guide]().
+If you are currently running Tasking Manager version 2, you may be interested in the [migration guide](https://github.com/hotosm/tasking-manager/wiki/Migrating-from-TM2-to-TM3).
 
 If you are setting up a Tasking Manager instance from scratch (and do not need to transfer data), you may be interested in one of the installation guides from scratch on GNU/Linux: [Ubuntu 16.04](https://github.com/hotosm/tasking-manager/wiki/Client-Install-Script-for-Ubuntu-16.04) and [Centos 7](https://github.com/hotosm/tasking-manager/wiki/Deploying-on-Centos-7-using-Apache-or-Nginx).
 
