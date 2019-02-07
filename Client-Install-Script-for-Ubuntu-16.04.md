@@ -18,8 +18,8 @@ npm i browser-sync --save &&
 sudo apt-get -y install postgresql-9.5 &&
 sudo apt-get -y install libpq-dev &&
 sudo apt-get -y install postgresql-server-dev-9.5 &&
-wget http://postgis.net/stuff/postgis-2.2.4dev.tar.gz &&
-tar -xvzf postgis-2.2.4dev.tar.gz &&
+wget http://postgis.net/stuff/postgis-2.2.4.tar.gz &&
+tar -xvzf postgis-2.2.4.tar.gz &&
 sudo apt-get -y install libxml2 &&
 sudo apt-get -y install libxml2-dev &&
 sudo apt-get -y install libgeos-3.5.0 &&
@@ -28,7 +28,7 @@ sudo apt-get -y install libproj9 &&
 sudo apt-get -y install libproj-dev &&
 sudo apt-get -y install libgdal1-dev &&
 sudo apt-get -y install libjson-c-dev &&
-cd postgis-2.2.4dev &&
+cd postgis-2.2.4 &&
 ./configure &&
 make &&
 sudo make install &&
