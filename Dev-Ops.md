@@ -71,3 +71,10 @@ Finally, add the environmental variable to access the database:
 `
 export TM_DB=postgresql://hottm:hottm@localhost/tasking-manager
 `
+
+### Use an existing data dump
+
+- Access the dump from `/tests/task_pop.sql`
+- `createdb task_pop -o <postgres_username>`
+- `psql task_pop < task_pop.sql`
+- `export TM_DB=postgresql://<username>:<password>@localhost/task_pop`
