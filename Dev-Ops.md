@@ -66,7 +66,14 @@ $ \c "tasking-manager";
 $ CREATE EXTENSION postgis;
 ```
 
-Finally, add the environmental variable to access the database:
+Finally, add the environmental variables to `tasking-manager.env` access the database:
+ 
+```
+POSTGRES_DB=tasking-manager
+POSTGRES_USER=hottm
+POSTGRES_PASSWORD=hottm
+POSTGRES_ENDPOINT=localhost
+```
 
 `
 export TM_DB=postgresql://hottm:hottm@localhost/tasking-manager
@@ -74,7 +81,18 @@ export TM_DB=postgresql://hottm:hottm@localhost/tasking-manager
 
 ### Use an existing data dump
 
-- Access the dump from `/tests/task_pop.sql`
-- `createdb task_pop -o <postgres_username>`
-- `psql task_pop < task_pop.sql`
-- `export TM_DB=postgresql://<username>:<password>@localhost/task_pop`
+- Access the dump from `/tests/database/tasking-manager.sql`
+- `createdb tasking-manager -o <postgres_username>`
+- `psql tasking-manager < tasking_manager.sql`
+- Adjust `tasking-manager.env` values
+
+```
+POSTGRES_DB=tasking-manager
+POSTGRES_USER=database-user-name
+POSTGRES_PASSWORD=database-user-password
+POSTGRES_ENDPOINT=localhost
+```
+
+Make sure you're an admin in your local DB, so that you can create projects. You can do this with:
+
+`psql -d tasking_manager -c "UPDATE users set role = 1 where username = '<osm_username>'" UPDATE 1`
