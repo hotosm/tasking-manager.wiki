@@ -81,9 +81,9 @@ export TM_DB=postgresql://hottm:hottm@localhost/tasking-manager
 
 ### Use an existing data dump
 
-- Access the dump from `/tests/database/tasking-manager.sql`
-- `createdb tasking-manager -o <postgres_username>`
-- `psql tasking-manager < tasking-manager.sql`
+- Access the dump from `/tests/database/taskingmanager.sql`
+- `createdb taskingmanager --o <postgres_username>`
+- `psql taskingmanager < taskingmanager.sql`
 - Adjust `tasking-manager.env` values
 
 ```
